@@ -9,6 +9,7 @@
     * [Single LED excitacion](LEDControl#Single-LED-excitation)
     * [Complex LED exciacion](LEDControl#Complex-LED-excitation)
 * ### [Settings](Settings)
+    * [Settings Arduino](Settings#Arduino)
     * [Settings LEDs](Settings#LEDs)
     * [Settings MFLI](Settings#MFLI)
 * ### [Arduino](Arduino)
