@@ -7,8 +7,8 @@
 ### Marker Range
 ![Markers](https://github.com/christianhermann/EnhancedLEDControl/assets/89738195/2cb45146-d14e-44c6-a81c-a4b902d59d13)
 
-## Settings LEDs
+## LEDs
 ![Enhanced LEDControl Settings](https://github.com/christianhermann/EnhancedLEDControl/assets/89738195/2ddec73a-4e2e-4176-9837-0531336face9)
 
-## Settings MFLI
+## MFLI
 ![Enhanced LEDControl Settings MFLI](https://github.com/christianhermann/EnhancedLEDControl/assets/89738195/8fc1a7c9-61e8-472f-a7bf-7fb036e7fd84)
