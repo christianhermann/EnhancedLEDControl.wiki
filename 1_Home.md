@@ -1,8 +1,14 @@
 # Table of content:
 
 * ### [Installation](Installation)
-* ### [Main Menu](Main-Menu)
+* ### [FRET](FRET)
+    * [FRET Arduino](FRET#Arduino)
+    * [FRET MFLI](FRET#MFLI)
+    * [FRET with lightpulse](FRET#Lightpulse)
+* ### [LED Control](LEDControl)
+    * [Single LED excitacion](LEDControl#Single-LED-excitation)
+    * [Complex LED exciacion](LEDControl#Complex-LED-excitation)
 * ### [Settings](Settings)
-    * [Import](Settings#import)
-    * [Packages](Settings#packages)
-    * [Other](Settings#other)
+    * [Settings LEDs](Settings#LEDs)
+    * [Settings MFLI](Settings#MFLI)
+
